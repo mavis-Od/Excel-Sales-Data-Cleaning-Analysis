@@ -1,4 +1,4 @@
-**# Excel Sales Data Cleaning, Analysis and Management Reporting
+# Excel Sales Data Cleaning, Analysis and Management Reporting
 
 ## Project Overview
 
@@ -40,7 +40,7 @@ The following activities were completed:
 8. Identified invalid unit prices and documented the affected records.
 9. Created a revenue column by multiplying quantity by unit price.
 
-## Data Quality Results
+# Data Quality Results
 
 | Data Quality Check | Result |
 |---|---:|
@@ -55,7 +55,7 @@ The following activities were completed:
 
 **Data quality note:** Five Notebook Pack transactions contained negative unit prices of -₦500 each. These records were flagged for investigation rather than silently changed.
 
-## Key Business Results
+# Key Business Results
 
 | Performance Indicator | Result |
 |---|---:|
@@ -71,21 +71,21 @@ The following activities were completed:
 | Lowest Sales Volume Month | September |
 | September Units Sold | 17 |
 
-## Key Business Observations
+# Key Business Observations
 
 - May recorded the highest monthly revenue.
 - September recorded the lowest revenue and lowest sales volume.
 - August recorded the highest number of units sold, although its revenue was below May's.
 - The five negative unit-price records require further investigation before the affected revenue figures are relied upon.
 
-## Recommendations
+# Recommendations
 
 1. Investigate the reasons for September's low sales performance.
 2. Examine the products and sales channels that contributed to May's strong revenue.
 3. Review August's product mix and pricing to understand why high sales volume did not produce the highest revenue.
 4. Investigate the five negative unit-price transactions and confirm whether they represent data-entry errors, refunds or another business transaction type.
 
-## Project Deliverables
+# Project Deliverables
 
 - Cleaned Excel sales workbook.
 - Monthly sales summary.
@@ -93,7 +93,7 @@ The following activities were completed:
 - Monthly sales volume chart.
 - Management report exported as PDF.
 
-## Skills Demonstrated
+# Skills Demonstrated
 
 - Data cleaning and preparation
 - Data validation
@@ -106,8 +106,8 @@ The following activities were completed:
 - Business reporting
 - Data-driven recommendations
 
-## Conclusion
+# Conclusion
 
 This project demonstrates how Excel can be used to transform raw sales data into meaningful business information. It combines data preparation, validation, analysis and reporting to support better business understanding and decision-making.
 
-*This is a self-directed portfolio project completed for practical learning and demonstration of Excel data analysis skills.***
+This is a self-directed portfolio project completed for practical learning and demonstration of Excel data analysis skills.
